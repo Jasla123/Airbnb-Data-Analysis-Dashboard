@@ -93,4 +93,8 @@ It can support better decision-making for business and analysis purposes.
 * Power BI
 * Airbnb NYC Dataset (CSV)
 
+---
+
+video link: https://drive.google.com/file/d/1rdGpQD_MS0Akhx_cSy8646xCP2C5Vmrw/view?usp=sharing
+
 
